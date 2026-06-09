@@ -86,12 +86,4 @@ Password: password123
 - AWS Deployment
 - Mobile App Support
 
-## Author
 
-Rishabh Kumar
-
-B.Tech CSE, SRM Institute of Science and Technology
-
-## License
-
-MIT License
